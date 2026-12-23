@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seu prêmio!</title>
+<style>
+body {
+  background:#171717;
+  color:white;
+  font-family:Arial;
+  text-align:center;
+  padding:30px 15px;
+}
+h1 {color:#ff3030;}
+button {
+  background:#16a34a;
+  color:white;
+  border:0;
+  padding:17px 35px;
+  border-radius:10px;
+  font-size:20px;
+  margin-top:25px;
+}
+#virus,#final {display:none;}
+.rad {font-size:75px;color:yellow;}
+</style>
+</head>
+<body>
+
+<div id="premio">
+  <div style="font-size:75px">🎉🎁</div>
+  <h1 style="color:#16e76b">PARABÉNS!</h1>
+  <h2>Você ganhou um prêmio de R$ 50!</h2>
+  <p>Clique para ganhar seu prêmio!</p>
+  <button onclick="mostrarVirus()">RESGATAR PRÊMIO</button>
+</div>
+
+<div id="virus">
+  <div class="rad">☢️</div>
+  <h1>⚠️ VÍRUS ENCONTRADO!</h1>
+  <h2>Seu dispositivo está em perigo!</h2>
+  <hr>
+  <h2>📍 LOCALIZAÇÃO EXPOSTA</h2>
+  <button onclick="mostrarFinal()" style="background:#dc2626">SAIR</button>
+</div>
+
+<div id="final">
+  <h1>KKKKKK CAIU NA PEGADINHA!</h1>
+  <div style="font-size:130px">🐒🖕</div>
+  <h2>TE PEGUEI! 😂</h2>
+</div>
+
+<script>
+function mostrarVirus(){
+  document.getElementById("premio").style.display="none";
+  document.getElementById("virus").style.display="block";
+}
+function mostrarFinal(){
+  document.getElementById("virus").style.display="none";
+  document.getElementById("final").style.display="block";
+}
+</script>
+
+</body>
+</html>
