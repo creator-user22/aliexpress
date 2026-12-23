@@ -1,5 +1,4 @@
 
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -15,7 +14,9 @@ body {
   text-align: center;
   padding: 30px 15px;
 }
+
 h1 { color: #ff3030; }
+
 button {
   background: #16a34a;
   color: white;
@@ -25,8 +26,14 @@ button {
   font-size: 20px;
   margin-top: 25px;
 }
+
 #virus, #final { display: none; }
-.rad { font-size: 75px; color: yellow; }
+
+.rad {
+  font-size: 75px;
+  color: yellow;
+}
+
 .gorila {
   width: 100%;
   max-width: 350px;
@@ -47,16 +54,20 @@ button {
 
 <div id="virus">
   <div class="rad">☢️</div>
-  <h1>⚠️ PEGADINHA!</h1>
-  <h2>Seu dispositivo está seguro. Isso é só uma brincadeira!</h2>
+  <h1>⚠️ VÍRUS ENCONTRADO!</h1>
+  <h2>Seu dispositivo está em perigo!</h2>
+  <hr>
+  <h2>📍 LOCALIZAÇÃO EXPOSTA</h2>
   <button onclick="mostrarFinal()" style="background:#dc2626">SAIR</button>
 </div>
 
 <div id="final">
   <h1>KKKKKK CAIU NA PEGADINHA!</h1>
+
   <img class="gorila"
   src="file_0000000060dc920eb69a43148807461c.png"
   alt="Gorila mostrando o dedo">
+
   <h2>TE PEGUEI! 😂</h2>
 </div>
 
